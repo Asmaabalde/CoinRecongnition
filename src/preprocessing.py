@@ -6,7 +6,6 @@ def preprocess_image(path):
     - Chargement
     - Conversion en niveaux de gris
     - Flou gaussien
-    - Détection de contours (Canny)
     """
 
     #  Chargement de l'image
